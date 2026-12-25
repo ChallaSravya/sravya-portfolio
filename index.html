@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sravya Challa — CSE-AIML student, aspiring software engineer and builder of practical technology projects.">
+  <meta name="theme-color" content="#080d1b">
+  <title>Sravya Challa | Developer Universe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="space-bg" aria-hidden="true"><canvas id="starfield"></canvas><div class="nebula nebula-one"></div><div class="nebula nebula-two"></div></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Sravya Challa home"><span class="brand-mark">SC</span><span>SRAVYA<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a><a href="#skills">Constellation</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions"><span class="availability"><i></i> Open to internships</span><button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☼</button></div>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> DEVELOPER UNIVERSE <span class="mono">/ 2026—28</span></p>
+        <h1>Turning curiosity<br>into <span class="gradient-text">creation.</span></h1>
+        <p class="hero-subtitle">I'm <strong>Sravya Challa</strong> — a Computer Science and Engineering student specializing in AI &amp; ML at SR University, building practical software and AI-powered applications.</p>
+        <div class="role-line"><span class="role-prefix">CURRENTLY EXPLORING</span><span id="roleText">Java & backend development</span><span class="cursor">|</span></div>
+        <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span>↗</span></a><a class="button button-ghost" href="#contact">Let's connect</a></div>
+        <div class="hero-meta"><span><b>01</b> Curious by nature</span><span><b>02</b> Builder by practice</span><span><b>03</b> Always learning</span></div>
+      </div>
+      <div class="orbit-wrap" aria-label="SC initials surrounded by orbiting planets">
+        <div class="orbit orbit-outer"></div><div class="orbit orbit-middle"></div><div class="orbit orbit-inner"></div>
+        <span class="planet planet-a"></span><span class="planet planet-b"></span><span class="planet planet-c"></span>
+        <div class="core"><span class="core-kicker">THE MIND BEHIND THE CODE</span><strong>SC</strong><span class="core-caption">BUILD · LEARN · REPEAT</span></div>
+        <div class="orbit-label label-top">IDEAS IN MOTION</div><div class="orbit-label label-bottom">WARANGAL, INDIA · 17.98° N</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section-shell intro-section" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / ORIGIN STORY</p><h2>A little about <span class="gradient-text">my orbit.</span></h2></div>
+      <div class="intro-grid">
+        <div class="intro-main"><p class="large-copy">I believe good technology starts with a simple question: <em>“How can this be better?”</em></p><p>I'm pursuing a B.Tech in Computer Science and Engineering (AI & ML) at SR University. I enjoy learning by building — from web applications and Python projects to exploring Java, backend development and cloud technologies.</p><p>I'm currently strengthening my programming and problem-solving foundations while looking for opportunities to contribute, learn from experienced teams and grow as an engineer.</p></div>
+        <div class="fact-card"><div class="fact-row"><span>BASE</span><strong>Warangal, India</strong></div><div class="fact-row"><span>EDUCATION</span><strong>B.Tech · CSE-AIML</strong></div><div class="fact-row"><span>CGPA</span><strong>8.8 / 10.0</strong></div><div class="fact-row"><span>GRADUATION</span><strong>2028 (expected)</strong></div><div class="fact-row"><span>CLASS XII</span><strong>80%</strong></div><div class="fact-row"><span>FOCUS</span><strong>Software · AI · Backend</strong></div><div class="fact-row"><span>STATUS</span><strong class="status-text">Open to internships</strong></div></div>
+      </div>
+    </section>
+
+    <section class="section-shell skills-section" id="skills">
+      <div class="section-heading"><p class="eyebrow">02 / SKILL CONSTELLATION</p><h2>Explore my <span class="gradient-text">toolkit.</span></h2><p class="section-note">Select a star to see where I'm learning and applying that skill. Skill levels are intentionally not rated — this is a learning map, not a claim of mastery.</p></div>
+      <div class="constellation-panel">
+        <div class="constellation" id="constellation">
+          <svg class="constellation-lines" viewBox="0 0 700 390" preserveAspectRatio="none" aria-hidden="true"><path d="M350 195 L160 95 L80 220 M350 195 L260 315 L80 220 M350 195 L520 85 L620 200 M350 195 L540 310 L620 200 M350 195 L350 48 M350 195 L350 350"/></svg>
+          <button class="skill-star star-center active" data-skill="overview"><span>SC</span><small>CORE</small></button>
+          <button class="skill-star star-java" data-skill="java"><span>Java</span><small>LANGUAGE</small></button>
+          <button class="skill-star star-python" data-skill="python"><span>Python</span><small>LANGUAGE</small></button>
+          <button class="skill-star star-web" data-skill="web"><span>HTML · CSS</span><small>FRONTEND</small></button>
+          <button class="skill-star star-sql" data-skill="sql"><span>SQL</span><small>DATABASE</small></button>
+          <button class="skill-star star-ai" data-skill="ai"><span>AI / ML</span><small>DOMAIN</small></button>
+          <button class="skill-star star-tools" data-skill="tools"><span>Git · GitHub</span><small>TOOLS</small></button>
+        </div>
+        <aside class="skill-detail" aria-live="polite"><p class="eyebrow">SELECTED STAR</p><h3 id="skillTitle">The learning mindset</h3><p id="skillDescription">I build my skills through hands-on projects, practice and continuous learning. Choose a star to explore individual areas.</p><div class="skill-tags" id="skillTags"><span>Problem solving</span><span>Curiosity</span><span>Consistency</span></div></aside>
+      </div>
+    </section>
+
+    <section class="section-shell projects-section" id="projects">
+      <div class="section-heading"><p class="eyebrow">03 / MISSION LOG</p><h2>Things I've <span class="gradient-text">built.</span></h2><p class="section-note">A selection of academic projects. Open a project to explore its details and jump to the source code on GitHub.</p></div>
+      <div class="filter-row" id="projectFilters"><button class="filter active" data-filter="all">All projects <span>02</span></button><button class="filter" data-filter="java">Java</button><button class="filter" data-filter="python">Python</button><button class="filter" data-filter="web">Web</button></div>
+      <div class="project-grid" id="projectGrid">
+        <article class="project-card" data-category="java web" data-project="smartcare"><div class="project-top"><span class="project-index">PROJECT / 01</span><span class="project-symbol">✳</span></div><div class="project-art art-health"><span class="art-orbit"></span><span class="art-cross">+</span><span class="art-label">SMARTCARE<br>CONNECT</span></div><div class="project-info"><div class="tag-row"><span>Java</span><span>Spring Boot</span><span>MySQL</span></div><h3>SmartCare Connect</h3><p>A healthcare management platform connecting patients with hospitals and simplifying access to healthcare services.</p><button class="text-link project-open" data-project="smartcare">View project details &amp; source ↗</button></div></article>
+        <article class="project-card" data-category="python web" data-project="skillswap"><div class="project-top"><span class="project-index">PROJECT / 02</span><span class="project-symbol">⇄</span></div><div class="project-art art-swap"><span class="swap-circle">SKILL<br>↔<br>SHARE</span><span class="art-label">LEARN TOGETHER</span></div><div class="project-info"><div class="tag-row"><span>Python</span><span>Flask</span><span>SQLite</span></div><h3>SkillSwap</h3><p>A student skill-exchange platform for discovering peers, sharing skills and learning collaboratively.</p><button class="text-link project-open" data-project="skillswap">View project details &amp; source ↗</button></div></article>
+      </div>
+    </section>
+
+    <section class="section-shell terminal-section">
+      <div class="section-heading"><p class="eyebrow">04 / DIRECT ACCESS</p><h2>A portfolio with a <span class="gradient-text">command line.</span></h2><p class="section-note">Try a command. It's a playful shortcut to the important parts of my portfolio.</p></div>
+      <div class="terminal"><div class="terminal-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>sravya@universe: ~</span><span class="terminal-live">● ONLINE</span></div><div class="terminal-body" id="terminalOutput"><p class="terminal-muted">Welcome, visitor. Type <b>help</b> to see available commands.</p><p><span class="prompt">visitor@universe:~$</span> <span>help</span></p></div><form class="terminal-input" id="terminalForm"><label for="commandInput" class="prompt">visitor@universe:~$</label><input id="commandInput" autocomplete="off" spellcheck="false" placeholder="type a command..." aria-label="Terminal command"><button aria-label="Run command">↵</button></form><div class="terminal-hints"><span>TRY:</span><button data-command="about">about</button><button data-command="skills">skills</button><button data-command="projects">projects</button><button data-command="contact">contact</button></div></div>
+    </section>
+
+    <section class="section-shell journey-section" id="journey">
+      <div class="section-heading"><p class="eyebrow">05 / FLIGHT PATH</p><h2>Still in <span class="gradient-text">ascent.</span></h2><p class="section-note">A snapshot of my learning journey. I'll keep adding verified milestones as I grow.</p></div>
+      <div class="timeline"><div class="timeline-item"><span class="timeline-dot"></span><span class="timeline-date">2024 — 2028</span><div><h3>B.Tech · CSE (AI & ML)</h3><p>SR University · Building foundations in computer science, programming and artificial intelligence.</p></div><span class="timeline-state">IN PROGRESS</span></div><div class="timeline-item"><span class="timeline-dot"></span><span class="timeline-date">PROJECT WORK</span><div><h3>Learning through building</h3><p>Developed project concepts across healthcare, nutrition, conversational AI and student collaboration.</p></div><span class="timeline-state">ONGOING</span></div><div class="timeline-item"><span class="timeline-dot"></span><span class="timeline-date">NEXT ORBIT</span><div><h3>Software engineering internship</h3><p>Looking to contribute to a team, strengthen engineering practices and learn from real-world software delivery.</p></div><span class="timeline-state state-open">OPEN TO OPPORTUNITY</span></div></div>
+    </section>
+
+    <section class="section-shell certificates-section" id="certificates">
+      <div class="section-heading"><p class="eyebrow">06 / LEARNING MILESTONES</p><h2>Learning beyond the <span class="gradient-text">classroom.</span></h2><p class="section-note">Selected certificates listed in my resume.</p></div>
+      <div class="certificate-grid">
+        <article class="certificate-card"><span class="certificate-mark">MS</span><div><h3>Microsoft AI &amp; Generative AI</h3><p>Introduction to AI concepts · Introduction to Gen AI and Agents · Explore Gen AI · Explore AI basics</p></div></article>
+        <article class="certificate-card"><span class="certificate-mark">EY</span><div><h3>EY – Microsoft AI Skills Passport</h3><p>AI learning pathway and skills passport.</p></div></article>
+        <article class="certificate-card"><span class="certificate-mark">AZ</span><div><h3>Introduction to Java on Azure</h3><p>Microsoft learning certificate.</p></div></article>
+        <article class="certificate-card"><span class="certificate-mark">DS</span><div><h3>Data Science Essentials with Python</h3><p>Prodigy Infotech.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section-shell contact-section" id="contact">
+      <div class="contact-card"><div><p class="eyebrow">07 / TRANSMISSION OPEN</p><h2>Have a good problem?<br><span class="gradient-text">Let's solve it.</span></h2><p class="contact-copy">I'm interested in software engineering and AI/ML internship opportunities, collaborative projects and conversations with people who love building.</p><div class="contact-actions"><a class="button button-primary" id="emailLink" href="mailto:Shravschalla05@gmail.com">Send a message ↗</a><a class="button button-ghost" href="assets/Sravya_Challa_Resume.pdf" download>Download resume ↓</a><button class="button button-ghost" id="copyEmail">Copy email</button></div></div><div class="contact-orbit"><div class="contact-core">SC</div><span>✦</span><i></i></div></div>
+      <div class="social-row"><a href="https://github.com/ChallaSravya" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/challa-sravya/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://leetcode.com/u/exlTAEgxPa/" target="_blank" rel="noreferrer">LeetCode ↗</a><a href="mailto:Shravschalla05@gmail.com">Email ↗</a><span class="social-note">Built with curiosity and code.</span></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">SC</span><span>SRAVYA<span class="brand-dot">.</span></span></a><span>© <span id="year"></span> Sravya Challa · Made on Earth, for the universe.</span><a href="#home">Back to top ↑</a></footer>
+
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden><div class="modal"><button class="modal-close" id="modalClose" aria-label="Close project details">×</button><p class="eyebrow" id="modalIndex">MISSION / 01</p><h2 id="modalTitle">Project title</h2><p id="modalDescription"></p><div class="modal-tags" id="modalTags"></div><p class="modal-note">The source button currently opens my GitHub repositories. Project-specific repository links and live demos can be connected here.</p><div class="modal-actions"><a class="button button-primary" id="modalGithub" href="https://github.com/ChallaSravya?tab=repositories" target="_blank" rel="noreferrer">View source code ↗</a><a class="button button-ghost" id="modalDemo" href="#" target="_blank" rel="noreferrer" hidden>Live demo ↗</a><button class="button button-ghost" id="modalDone">Close</button></div></div></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
